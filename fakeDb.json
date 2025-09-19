@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Galaxy S23 Ultra",
+      "brand": "Samsung",
+      "price": 1199,
+      "image": "https://picsum.photos/500/500",
+      "stock": 15,
+      "rating": 4.8,
+      "description": "Flagship Samsung phone with 200MP camera, Snapdragon 8 Gen 2, and stunning AMOLED display."
+    },
+    {
+      "id": 2,
+      "name": "iPhone 15 Pro",
+      "brand": "Apple",
+      "price": 1299,
+      "image": "https://picsum.photos/500/500",
+      "stock": 10,
+      "rating": 4.9,
+      "description": "Apple’s most powerful phone with A17 Pro chip, titanium body, and advanced camera system."
+    },
+    {
+      "id": 3,
+      "name": "Pixel 8 Pro",
+      "brand": "Google",
+      "price": 999,
+      "image": "https://picsum.photos/500/500",
+      "stock": 20,
+      "rating": 4.7,
+      "description": "Google’s best camera phone with Tensor G3 chip, AI features, and clean Android experience."
+    },
+    {
+      "id": 4,
+      "name": "OnePlus 12",
+      "brand": "OnePlus",
+      "price": 799,
+      "image": "https://picsum.photos/500/500",
+      "stock": 30,
+      "rating": 4.5,
+      "description": "High-performance phone with Snapdragon 8 Gen 2, 120Hz AMOLED display, and fast charging."
+    },
+    {
+      "id": 5,
+      "name": "Xiaomi 13 Pro",
+      "brand": "Xiaomi",
+      "price": 899,
+      "image": "https://picsum.photos/500/500",
+      "stock": 25,
+      "rating": 4.6,
+      "description": "Powerful Xiaomi phone with Leica-tuned cameras and immersive display experience."
+    },
+    {
+      "id": 6,
+      "name": "Nothing Phone 2",
+      "brand": "Nothing",
+      "price": 699,
+      "image": "https://picsum.photos/500/500",
+      "stock": 18,
+      "rating": 4.3,
+      "description": "Unique transparent design, Glyph lights, Snapdragon 8+ Gen 1, and smooth performance."
+    },
+    {
+      "id": 7,
+      "name": "Motorola Edge 40",
+      "brand": "Motorola",
+      "price": 649,
+      "image": "https://picsum.photos/500/500",
+      "stock": 22,
+      "rating": 4.2,
+      "description": "Sleek curved display, 50MP camera, fast charging, and clean Android software."
+    },
+    {
+      "id": 8,
+      "name": "Realme GT 6",
+      "brand": "Realme",
+      "price": 599,
+      "image": "https://picsum.photos/500/500",
+      "stock": 35,
+      "rating": 4.4,
+      "description": "Affordable flagship killer with Snapdragon 8s Gen 3, AMOLED display, and long battery life."
+    }
+  ]
+}
